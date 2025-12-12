@@ -1,0 +1,815 @@
+AZ-900 — 100 Multiple-Choice Questions (Answers at the End)
+
+Do not worry — questions are NOT repeated.
+
+🟦 Topic 1: Cloud Concepts (20 Questions)
+1. Which of the following best describes cloud computing?
+
+A. Delivering IT resources over a local network
+B. Delivering compute, storage, and networking over the internet
+C. A physical data center owned by an organization
+D. Only a software delivery model
+
+2. Which deployment model combines on-premises and cloud resources?
+
+A. Public cloud
+B. Private cloud
+C. Hybrid cloud
+D. Distributed cloud
+
+3. What is elasticity in cloud computing?
+
+A. Ability to increase resources only
+B. Ability to scale resources automatically based on demand
+C. Ability to reduce storage only
+D. Ability to migrate VMs
+
+4. Which cloud model offers the highest level of control?
+
+A. SaaS
+B. PaaS
+C. IaaS
+D. Serverless
+
+5. Which term describes paying only for the resources you use?
+
+A. Capital expenditure
+B. Consumption-based model
+C. Baseline pricing
+D. Reserved pricing
+
+6. Which benefit describes the ability to operate from different locations worldwide?
+
+A. High availability
+B. Fault tolerance
+C. Global reach
+D. Disaster recovery
+
+7. CapEx refers to:
+
+A. Ongoing operational bills
+B. Upfront investment in infrastructure
+C. Pay-as-you-go billing
+D. Automatic scaling
+
+8. What is serverless computing?
+
+A. Servers without operating systems
+B. Applications run without managing servers
+C. Windows-only hosting
+D. Hosting only VMs
+
+9. Which cloud model provides ready-to-use software?
+
+A. IaaS
+B. PaaS
+C. SaaS
+D. FaaS
+
+10. Which is NOT an advantage of cloud computing?
+
+A. No need for physical maintenance
+B. Unlimited scalability
+C. Guaranteed zero downtime
+D. Lower upfront cost
+
+11. What is agility in cloud computing?
+
+A. Faster deployment of resources
+B. Cheaper billing
+C. Larger storage capacity
+D. Automation
+
+12. Which is an example of PaaS?
+
+A. Office 365
+B. Azure SQL Database
+C. Azure Virtual Machines
+D. Azure Networking
+
+13. What is fault tolerance?
+
+A. Ability to recover from failures automatically
+B. Deploying multiple apps
+C. Encrypting data
+D. Network isolation
+
+14. Public cloud is:
+
+A. Fully controlled by the user
+B. Dedicated environment for one user
+C. Shared infrastructure offered by third-party providers
+D. Offline data center
+
+15. Which feature allows cloud resources to be allocated instantly?
+
+A. Self-service provisioning
+B. RBAC
+C. Encryption
+D. MFA
+
+16. What is vertical scaling?
+
+A. Adding more VMs
+B. Increasing CPU/RAM of an existing VM
+C. Increasing network bandwidth
+D. Adding more users
+
+17. What is horizontal scaling?
+
+A. Adding more servers/VMs
+B. Increasing memory of one machine
+C. Reducing compute power
+D. Increasing storage only
+
+18. Which term refers to multiple customers sharing cloud infrastructure?
+
+A. Multitenancy
+B. Hybrid cloud
+C. Virtualization
+D. SaaS
+
+19. Which pricing model offers the highest discount?
+
+A. Pay-as-you-go
+B. Spot pricing
+C. Reserved instances
+D. Free tier
+
+20. What does high availability ensure?
+
+A. System always has maximum speed
+B. System recovers after weeks
+C. System remains accessible with minimal downtime
+D. System is offline often
+
+🟪 Topic 2: Core Azure Services (20 Questions)
+21. What is an Azure Region?
+
+A. A firewall configuration
+B. A collection of related subscriptions
+C. A geographical area with multiple data centers
+D. A security boundary
+
+22. What is an Availability Zone?
+
+A. Different Azure accounts
+B. An isolated data center within a region
+C. A virtual network
+D. A pricing plan
+
+23. Which service provides object storage?
+
+A. Azure SQL
+B. Azure Blob Storage
+C. Azure Files
+D. Azure Queue
+
+24. Azure Virtual Machines are part of which category?
+
+A. Storage
+B. Compute
+C. Identity
+D. Networking
+
+25. Which Azure service is serverless compute?
+
+A. Azure Functions
+B. Azure VM
+C. Azure Kubernetes Service
+D. Azure App Service
+
+26. Azure App Service is mainly used for:
+
+A. Hosting databases
+B. Hosting web apps
+C. Managing networking
+D. Running containers only
+
+27. Azure VNet allows:
+
+A. Creating email accounts
+B. Creating isolated private networks
+C. Managing databases
+D. Storing unstructured data
+
+28. Azure SQL Database is:
+
+A. IaaS
+B. PaaS
+C. SaaS
+D. Hybrid
+
+29. Which storage type is best for big media files?
+
+A. Tables
+B. Blobs
+C. Queues
+D. Files
+
+30. AKS stands for:
+
+A. Azure Key Storage
+B. Azure Kubernetes Service
+C. Azure Kernel System
+D. Azure Kernel Server
+
+31. Which service is used for NoSQL data?
+
+A. Azure Cosmos DB
+B. Azure SQL
+C. Azure Files
+D. Azure Table only
+
+32. Which service enables messaging between apps?
+
+A. Azure Queue Storage
+B. Azure Files
+C. Azure VM
+D. Azure Key Vault
+
+33. Azure Resource Group is:
+
+A. A set of billing accounts
+B. A container for resources
+C. A security group
+D. A private network
+
+34. Which service stores secrets and keys?
+
+A. Blob Storage
+B. Key Vault
+C. SQL DB
+D. VM
+
+35. Which tool is used for container orchestration?
+
+A. Azure Functions
+B. AKS
+C. Azure AD
+D. Azure Monitor
+
+36. Azure Load Balancer distributes:
+
+A. Storage
+B. Traffic across VMs
+C. Secrets
+D. Files
+
+37. What is Azure DNS used for?
+
+A. File storage
+B. Domain hosting
+C. VM creation
+D. Identity management
+
+38. VM Scale Sets provide:
+
+A. Manual scaling only
+B. Auto-scaling of identical VMs
+C. Web hosting
+D. Database backup
+
+39. Azure Storage redundancy ensures:
+
+A. Faster VM creation
+B. Data replication across zones
+C. Larger disks
+D. Fewer networks
+
+40. Azure CDN is used for:
+
+A. Delivering content globally
+B. Hosting VMs
+C. VPN access
+D. Email sending
+
+🟧 Topic 3: Security, Identity & Compliance (20 Questions)
+41. Azure AD primarily provides:
+
+A. Cloud storage
+B. Identity and access management
+C. VM hosting
+D. Monitoring
+
+42. MFA stands for:
+
+A. Multi-Factor Authentication
+B. Multi File Access
+C. Multi Firewall Access
+D. Managed File Authentication
+
+43. RBAC determines:
+
+A. Who can access resources
+B. Network speed
+C. VM location
+D. Backup type
+
+44. Azure Firewall works at:
+
+A. Application level only
+B. Network level
+C. VM operating system
+D. Storage
+
+45. NSG filters traffic based on:
+
+A. Resource group
+B. Security rules (ports/IPs)
+C. Identity logs
+D. Storage tier
+
+46. Conditional Access is used for:
+
+A. Backup
+B. Enforcing access rules
+C. Encrypting databases
+D. Pricing
+
+47. Zero Trust assumes:
+
+A. Everything is safe
+B. Trust but verify
+C. Never trust, always verify
+D. Trust internal users only
+
+48. Azure Defender provides:
+
+A. Monitoring
+B. Security recommendations
+C. Billing alerts
+D. VM deployments
+
+49. Which service manages encryption keys?
+
+A. Azure VM
+B. Azure Key Vault
+C. Azure Monitor
+D. Cosmos DB
+
+50. Azure Policy helps:
+
+A. Enforce rules and compliance
+B. Monitor logs
+C. Host web apps
+D. Encrypt VMs
+
+51. Azure DDoS Protection defends against:
+
+A. Data loss
+B. Malware
+C. High-volume traffic attacks
+D. Unauthorized logins only
+
+52. Which provides identity governance?
+
+A. Azure AD
+B. Blob Storage
+C. Log Analytics
+D. AKS
+
+53. Privileged Identity Management (PIM) provides:
+
+A. Just-in-time admin access
+B. VM scaling
+C. Routing
+D. Backup
+
+54. Data in transit is secured using:
+
+A. TLS/SSL
+B. RAID
+C. HTTP
+D. FTP
+
+55. Data at rest encryption means:
+
+A. Encrypting RAM
+B. Encrypting stored data
+C. Encrypting CPU
+D. Encrypting network packets only
+
+56. Azure Blueprints are used for:
+
+A. Automation
+B. Pre-configured governance templates
+C. App hosting
+D. VM creation
+
+57. Which service allows monitoring identity risks?
+
+A. Azure AD Identity Protection
+B. Azure Metrics
+C. NSG
+D. VM Manager
+
+58. Compliance Manager helps:
+
+A. Build VMs
+B. Assess compliance posture
+C. Run scripts
+D. Encrypt data
+
+59. Azure AD B2C is used for:
+
+A. Internal employees
+B. Customer identity management
+C. Backup settings
+D. Firewall creation
+
+60. Which feature prevents accidental deletion?
+
+A. RBAC
+B. Locks
+C. MFA
+D. Policy
+
+🟨 Topic 4: Azure Pricing, SLA & Lifecycle (20 Questions)
+61. Pricing in Azure mainly depends on:
+
+A. Weather
+B. Compute, storage & network usage
+C. VM color
+D. User type
+
+62. Azure Free Tier is valid for:
+
+A. 1 month
+B. 12 months + some always-free
+C. 7 days
+D. 24 months
+
+63. Which gives highest savings?
+
+A. Pay-as-you-go
+B. Spot instances
+C. Free trial
+D. Standard tier
+
+64. What does SLA define?
+
+A. Security level
+B. Uptime guarantee
+C. Price range
+D. Backup schedule
+
+65. Which has the highest SLA?
+
+A. Single VM
+B. VM with Availability Set
+C. VM with Availability Zones
+D. On-premises VM
+
+66. TCO Calculator helps compare:
+
+A. Cloud vs on-prem cost
+B. VM speed
+C. Storage types
+D. Network rules
+
+67. Pricing Calculator helps:
+
+A. Predict total monthly cost
+B. Fix errors
+C. Increase bandwidth
+D. Deploy networks
+
+68. Which factor affects VM cost?
+
+A. RAM/CPU size
+B. Desktop wallpaper
+C. Mouse type
+D. Screen size
+
+69. Lifecycle of Azure services includes:
+
+A. Coding → Debugging → Deleting
+B. Preview → GA → Update → Retire
+C. Alpha → Beta → Cancel
+D. Draft → Release
+
+70. What is CapEx?
+
+A. Operational expense
+B. Upfront spending on hardware
+C. VM billing
+D. Cloud bill
+
+71. What is OpEx?
+
+A. Paying for cloud services monthly
+B. Buying hardware upfront
+C. Office bills
+D. Resource group
+
+72. Which reduces cost for long-term workloads?
+
+A. Spot VMs
+B. Reserved Instances
+C. Free trial
+D. MFA
+
+73. What happens to spot VMs?
+
+A. They run forever
+B. They can be evicted anytime
+C. They are always cheaper
+D. They cannot be used
+
+74. Azure Billing Alert allows:
+
+A. Auto deletion
+B. Send warning when cost increases
+C. Encrypt VM
+D. Add users
+
+75. Which is NOT a pricing factor?
+
+A. Region
+B. Resource size
+C. Duration
+D. Theme color
+
+76. Which plan is best for critical apps?
+
+A. SLA 99%
+B. SLA 99.9%
+C. SLA 99.99%
+D. SLA 90%
+
+77. Azure cost management helps with:
+
+A. Traffic routing
+B. Analyzing spending
+C. App creation
+D. Security logs
+
+78. What is GA?
+
+A. General Availability
+B. Global Account
+C. Government Authorization
+D. General Access
+
+79. Azure service retirement means:
+
+A. Deleted from UI
+B. No longer supported
+C. Cheaper pricing
+D. Required for VMs
+
+80. Which shows estimated monthly cost?
+
+A. Azure Policy
+B. Pricing Calculator
+C. AD Connect
+D. NSG
+
+🟩 Topic 5: Azure Management & Monitoring (20 Questions)
+81. Azure Portal is used for:
+
+A. Writing code
+B. Managing all Azure resources visually
+C. Creating emails
+D. Storing files
+
+82. Azure CLI is used for:
+
+A. Deploying VMs using commands
+B. Image editing
+C. Billing
+D. File management
+
+83. Azure PowerShell is preferred for:
+
+A. Linux only
+B. Automation scripts
+C. SQL queries
+D. Gaming
+
+84. ARM stands for:
+
+A. Azure Resource Manager
+B. Azure Resource Machine
+C. Automatic Resource Model
+D. Access Rights Management
+
+85. ARM templates are:
+
+A. YAML-based scripts for automation
+B. Logs
+C. Firewalls
+D. Web apps
+
+86. Azure Monitor tracks:
+
+A. App performance and metrics
+B. Email inbox
+C. Passwords
+D. Keys
+
+87. Log Analytics is used for:
+
+A. File storage
+B. Querying logs
+C. Running Kubernetes
+D. VM networking
+
+88. Advisor provides:
+
+A. Security scans only
+B. Cost, security, and performance recommendations
+C. Database backup
+D. Serverless apps
+
+89. Which tool collects logs from resources?
+
+A. Azure Blueprints
+B. Azure Monitor
+C. Azure AD
+D. Key Vault
+
+90. Azure Automation allows:
+
+A. Running scripts for operations
+B. Hosting VMs
+C. Storing NoSQL data
+D. Scaling networks
+
+91. Which helps track resource health?
+
+A. Resource Health
+B. Key Vault
+C. NSG
+D. DDoS
+
+92. Service Health notifies:
+
+A. VM reboot schedule
+B. Azure outages & maintenance
+C. Billing alerts
+D. User roles
+
+93. Which is used for version control?
+
+A. Azure Repos
+B. Azure Blob
+C. App Service
+D. AKS
+
+94. DevOps pipelines help:
+
+A. Continuous integration and deployment
+B. Encrypt storage
+C. Scale VMs
+D. Create networks
+
+95. Azure Backup provides:
+
+A. VM snapshots
+B. Firewalls
+C. VPN connections
+D. Logs
+
+96. Azure Site Recovery helps with:
+
+A. Disaster recovery
+B. Cost alerts
+C. Role assignment
+D. VM scaling
+
+97. Which tool visualizes metrics?
+
+A. Metrics Explorer
+B. NSG
+C. ACR
+D. Azure DNA
+
+98. Which can be used to tag resources?
+
+A. Key Vault
+B. Azure Portal
+C. SQL DB
+D. Queue Storage
+
+99. Resource Locks prevent:
+
+A. Traffic
+B. Accidental deletion
+C. CPU overuse
+D. Authentication
+
+100. Activity Log records:
+
+A. Billing
+B. All control-plane operations on resources
+C. App performance
+D. Storage usage
+
+✅ ANSWERS (Do NOT scroll up — all are listed below)
+
+1. B
+2. C
+3. B
+4. C
+5. B
+6. C
+7. B
+8. B
+9. C
+10. C
+11. A
+12. B
+13. A
+14. C
+15. A
+16. B
+17. A
+18. A
+19. C
+20. C
+
+21. C
+22. B
+23. B
+24. B
+25. A
+26. B
+27. B
+28. B
+29. B
+30. B
+31. A
+32. A
+33. B
+34. B
+35. B
+36. B
+37. B
+38. B
+39. B
+40. A
+
+41. B
+42. A
+43. A
+44. B
+45. B
+46. B
+47. C
+48. B
+49. B
+50. A
+51. C
+52. A
+53. A
+54. A
+55. B
+56. B
+57. A
+58. B
+59. B
+60. B
+
+61. B
+62. B
+63. B
+64. B
+65. C
+66. A
+67. A
+68. A
+69. B
+70. B
+71. A
+72. B
+73. B
+74. B
+75. D
+76. C
+77. B
+78. A
+79. B
+80. B
+
+81. B
+82. A
+83. B
+84. A
+85. A
+86. A
+87. B
+88. B
+89. B
+90. A
+91. A
+92. B
+93. A
+94. A
+95. A
+96. A
+97. A
+98. B
+99. B
+100. B

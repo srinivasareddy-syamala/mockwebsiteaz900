@@ -1,0 +1,2538 @@
+{
+  "total_questions": 100,
+  "total_topics": 5,
+  "topics": [
+    {
+      "id": 1,
+      "name": "Cloud Concepts",
+      "questions": [
+        {
+          "number": 1,
+          "text": "Which of the following best describes cloud computing?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Delivering IT resources over a local network"
+            },
+            {
+              "letter": "B",
+              "text": "Delivering compute, storage, and networking over the internet"
+            },
+            {
+              "letter": "C",
+              "text": "A physical data center owned by an organization"
+            },
+            {
+              "letter": "D",
+              "text": "Only a software delivery model"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 2,
+          "text": "Which deployment model combines on-premises and cloud resources?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Public cloud"
+            },
+            {
+              "letter": "B",
+              "text": "Private cloud"
+            },
+            {
+              "letter": "C",
+              "text": "Hybrid cloud"
+            },
+            {
+              "letter": "D",
+              "text": "Distributed cloud"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 3,
+          "text": "What is elasticity in cloud computing?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Ability to increase resources only"
+            },
+            {
+              "letter": "B",
+              "text": "Ability to scale resources automatically based on demand"
+            },
+            {
+              "letter": "C",
+              "text": "Ability to reduce storage only"
+            },
+            {
+              "letter": "D",
+              "text": "Ability to migrate VMs"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 4,
+          "text": "Which cloud model offers the highest level of control?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "SaaS"
+            },
+            {
+              "letter": "B",
+              "text": "PaaS"
+            },
+            {
+              "letter": "C",
+              "text": "IaaS"
+            },
+            {
+              "letter": "D",
+              "text": "Serverless"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 5,
+          "text": "Which term describes paying only for the resources you use?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Capital expenditure"
+            },
+            {
+              "letter": "B",
+              "text": "Consumption-based model"
+            },
+            {
+              "letter": "C",
+              "text": "Baseline pricing"
+            },
+            {
+              "letter": "D",
+              "text": "Reserved pricing"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 6,
+          "text": "Which benefit describes the ability to operate from different locations worldwide?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "High availability"
+            },
+            {
+              "letter": "B",
+              "text": "Fault tolerance"
+            },
+            {
+              "letter": "C",
+              "text": "Global reach"
+            },
+            {
+              "letter": "D",
+              "text": "Disaster recovery"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 7,
+          "text": "CapEx refers to:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Ongoing operational bills"
+            },
+            {
+              "letter": "B",
+              "text": "Upfront investment in infrastructure"
+            },
+            {
+              "letter": "C",
+              "text": "Pay-as-you-go billing"
+            },
+            {
+              "letter": "D",
+              "text": "Automatic scaling"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 8,
+          "text": "What is serverless computing?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Servers without operating systems"
+            },
+            {
+              "letter": "B",
+              "text": "Applications run without managing servers"
+            },
+            {
+              "letter": "C",
+              "text": "Windows-only hosting"
+            },
+            {
+              "letter": "D",
+              "text": "Hosting only VMs"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 9,
+          "text": "Which cloud model provides ready-to-use software?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "IaaS"
+            },
+            {
+              "letter": "B",
+              "text": "PaaS"
+            },
+            {
+              "letter": "C",
+              "text": "SaaS"
+            },
+            {
+              "letter": "D",
+              "text": "FaaS"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 10,
+          "text": "Which is NOT an advantage of cloud computing?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "No need for physical maintenance"
+            },
+            {
+              "letter": "B",
+              "text": "Unlimited scalability"
+            },
+            {
+              "letter": "C",
+              "text": "Guaranteed zero downtime"
+            },
+            {
+              "letter": "D",
+              "text": "Lower upfront cost"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 11,
+          "text": "What is agility in cloud computing?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Faster deployment of resources"
+            },
+            {
+              "letter": "B",
+              "text": "Cheaper billing"
+            },
+            {
+              "letter": "C",
+              "text": "Larger storage capacity"
+            },
+            {
+              "letter": "D",
+              "text": "Automation"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 12,
+          "text": "Which is an example of PaaS?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Office 365"
+            },
+            {
+              "letter": "B",
+              "text": "Azure SQL Database"
+            },
+            {
+              "letter": "C",
+              "text": "Azure Virtual Machines"
+            },
+            {
+              "letter": "D",
+              "text": "Azure Networking"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 13,
+          "text": "What is fault tolerance?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Ability to recover from failures automatically"
+            },
+            {
+              "letter": "B",
+              "text": "Deploying multiple apps"
+            },
+            {
+              "letter": "C",
+              "text": "Encrypting data"
+            },
+            {
+              "letter": "D",
+              "text": "Network isolation"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 14,
+          "text": "Public cloud is:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Fully controlled by the user"
+            },
+            {
+              "letter": "B",
+              "text": "Dedicated environment for one user"
+            },
+            {
+              "letter": "C",
+              "text": "Shared infrastructure offered by third-party providers"
+            },
+            {
+              "letter": "D",
+              "text": "Offline data center"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 15,
+          "text": "Which feature allows cloud resources to be allocated instantly?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Self-service provisioning"
+            },
+            {
+              "letter": "B",
+              "text": "RBAC"
+            },
+            {
+              "letter": "C",
+              "text": "Encryption"
+            },
+            {
+              "letter": "D",
+              "text": "MFA"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 16,
+          "text": "What is vertical scaling?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Adding more VMs"
+            },
+            {
+              "letter": "B",
+              "text": "Increasing CPU/RAM of an existing VM"
+            },
+            {
+              "letter": "C",
+              "text": "Increasing network bandwidth"
+            },
+            {
+              "letter": "D",
+              "text": "Adding more users"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 17,
+          "text": "What is horizontal scaling?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Adding more servers/VMs"
+            },
+            {
+              "letter": "B",
+              "text": "Increasing memory of one machine"
+            },
+            {
+              "letter": "C",
+              "text": "Reducing compute power"
+            },
+            {
+              "letter": "D",
+              "text": "Increasing storage only"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 18,
+          "text": "Which term refers to multiple customers sharing cloud infrastructure?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Multitenancy"
+            },
+            {
+              "letter": "B",
+              "text": "Hybrid cloud"
+            },
+            {
+              "letter": "C",
+              "text": "Virtualization"
+            },
+            {
+              "letter": "D",
+              "text": "SaaS"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 19,
+          "text": "Which pricing model offers the highest discount?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Pay-as-you-go"
+            },
+            {
+              "letter": "B",
+              "text": "Spot pricing"
+            },
+            {
+              "letter": "C",
+              "text": "Reserved instances"
+            },
+            {
+              "letter": "D",
+              "text": "Free tier"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 20,
+          "text": "What does high availability ensure?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "System always has maximum speed"
+            },
+            {
+              "letter": "B",
+              "text": "System recovers after weeks"
+            },
+            {
+              "letter": "C",
+              "text": "System remains accessible with minimal downtime"
+            },
+            {
+              "letter": "D",
+              "text": "System is offline often"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Core Azure Services",
+      "questions": [
+        {
+          "number": 21,
+          "text": "What is an Azure Region?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "A firewall configuration"
+            },
+            {
+              "letter": "B",
+              "text": "A collection of related subscriptions"
+            },
+            {
+              "letter": "C",
+              "text": "A geographical area with multiple data centers"
+            },
+            {
+              "letter": "D",
+              "text": "A security boundary"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 22,
+          "text": "What is an Availability Zone?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Different Azure accounts"
+            },
+            {
+              "letter": "B",
+              "text": "An isolated data center within a region"
+            },
+            {
+              "letter": "C",
+              "text": "A virtual network"
+            },
+            {
+              "letter": "D",
+              "text": "A pricing plan"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 23,
+          "text": "Which service provides object storage?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure SQL"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Blob Storage"
+            },
+            {
+              "letter": "C",
+              "text": "Azure Files"
+            },
+            {
+              "letter": "D",
+              "text": "Azure Queue"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 24,
+          "text": "Azure Virtual Machines are part of which category?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Storage"
+            },
+            {
+              "letter": "B",
+              "text": "Compute"
+            },
+            {
+              "letter": "C",
+              "text": "Identity"
+            },
+            {
+              "letter": "D",
+              "text": "Networking"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 25,
+          "text": "Which Azure service is serverless compute?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Functions"
+            },
+            {
+              "letter": "B",
+              "text": "Azure VM"
+            },
+            {
+              "letter": "C",
+              "text": "Azure Kubernetes Service"
+            },
+            {
+              "letter": "D",
+              "text": "Azure App Service"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 26,
+          "text": "Azure App Service is mainly used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Hosting databases"
+            },
+            {
+              "letter": "B",
+              "text": "Hosting web apps"
+            },
+            {
+              "letter": "C",
+              "text": "Managing networking"
+            },
+            {
+              "letter": "D",
+              "text": "Running containers only"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 27,
+          "text": "Azure VNet allows:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Creating email accounts"
+            },
+            {
+              "letter": "B",
+              "text": "Creating isolated private networks"
+            },
+            {
+              "letter": "C",
+              "text": "Managing databases"
+            },
+            {
+              "letter": "D",
+              "text": "Storing unstructured data"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 28,
+          "text": "Azure SQL Database is:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "IaaS"
+            },
+            {
+              "letter": "B",
+              "text": "PaaS"
+            },
+            {
+              "letter": "C",
+              "text": "SaaS"
+            },
+            {
+              "letter": "D",
+              "text": "Hybrid"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 29,
+          "text": "Which storage type is best for big media files?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Tables"
+            },
+            {
+              "letter": "B",
+              "text": "Blobs"
+            },
+            {
+              "letter": "C",
+              "text": "Queues"
+            },
+            {
+              "letter": "D",
+              "text": "Files"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 30,
+          "text": "AKS stands for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Key Storage"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Kubernetes Service"
+            },
+            {
+              "letter": "C",
+              "text": "Azure Kernel System"
+            },
+            {
+              "letter": "D",
+              "text": "Azure Kernel Server"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 31,
+          "text": "Which service is used for NoSQL data?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Cosmos DB"
+            },
+            {
+              "letter": "B",
+              "text": "Azure SQL"
+            },
+            {
+              "letter": "C",
+              "text": "Azure Files"
+            },
+            {
+              "letter": "D",
+              "text": "Azure Table only"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 32,
+          "text": "Which service enables messaging between apps?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Queue Storage"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Files"
+            },
+            {
+              "letter": "C",
+              "text": "Azure VM"
+            },
+            {
+              "letter": "D",
+              "text": "Azure Key Vault"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 33,
+          "text": "Azure Resource Group is:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "A set of billing accounts"
+            },
+            {
+              "letter": "B",
+              "text": "A container for resources"
+            },
+            {
+              "letter": "C",
+              "text": "A security group"
+            },
+            {
+              "letter": "D",
+              "text": "A private network"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 34,
+          "text": "Which service stores secrets and keys?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Blob Storage"
+            },
+            {
+              "letter": "B",
+              "text": "Key Vault"
+            },
+            {
+              "letter": "C",
+              "text": "SQL DB"
+            },
+            {
+              "letter": "D",
+              "text": "VM"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 35,
+          "text": "Which tool is used for container orchestration?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Functions"
+            },
+            {
+              "letter": "B",
+              "text": "AKS"
+            },
+            {
+              "letter": "C",
+              "text": "Azure AD"
+            },
+            {
+              "letter": "D",
+              "text": "Azure Monitor"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 36,
+          "text": "Azure Load Balancer distributes:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Storage"
+            },
+            {
+              "letter": "B",
+              "text": "Traffic across VMs"
+            },
+            {
+              "letter": "C",
+              "text": "Secrets"
+            },
+            {
+              "letter": "D",
+              "text": "Files"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 37,
+          "text": "What is Azure DNS used for?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "File storage"
+            },
+            {
+              "letter": "B",
+              "text": "Domain hosting"
+            },
+            {
+              "letter": "C",
+              "text": "VM creation"
+            },
+            {
+              "letter": "D",
+              "text": "Identity management"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 38,
+          "text": "VM Scale Sets provide:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Manual scaling only"
+            },
+            {
+              "letter": "B",
+              "text": "Auto-scaling of identical VMs"
+            },
+            {
+              "letter": "C",
+              "text": "Web hosting"
+            },
+            {
+              "letter": "D",
+              "text": "Database backup"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 39,
+          "text": "Azure Storage redundancy ensures:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Faster VM creation"
+            },
+            {
+              "letter": "B",
+              "text": "Data replication across zones"
+            },
+            {
+              "letter": "C",
+              "text": "Larger disks"
+            },
+            {
+              "letter": "D",
+              "text": "Fewer networks"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 40,
+          "text": "Azure CDN is used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Delivering content globally"
+            },
+            {
+              "letter": "B",
+              "text": "Hosting VMs"
+            },
+            {
+              "letter": "C",
+              "text": "VPN access"
+            },
+            {
+              "letter": "D",
+              "text": "Email sending"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Security, Identity & Compliance",
+      "questions": [
+        {
+          "number": 41,
+          "text": "Azure AD primarily provides:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Cloud storage"
+            },
+            {
+              "letter": "B",
+              "text": "Identity and access management"
+            },
+            {
+              "letter": "C",
+              "text": "VM hosting"
+            },
+            {
+              "letter": "D",
+              "text": "Monitoring"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 42,
+          "text": "MFA stands for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Multi-Factor Authentication"
+            },
+            {
+              "letter": "B",
+              "text": "Multi File Access"
+            },
+            {
+              "letter": "C",
+              "text": "Multi Firewall Access"
+            },
+            {
+              "letter": "D",
+              "text": "Managed File Authentication"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 43,
+          "text": "RBAC determines:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Who can access resources"
+            },
+            {
+              "letter": "B",
+              "text": "Network speed"
+            },
+            {
+              "letter": "C",
+              "text": "VM location"
+            },
+            {
+              "letter": "D",
+              "text": "Backup type"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 44,
+          "text": "Azure Firewall works at:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Application level only"
+            },
+            {
+              "letter": "B",
+              "text": "Network level"
+            },
+            {
+              "letter": "C",
+              "text": "VM operating system"
+            },
+            {
+              "letter": "D",
+              "text": "Storage"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 45,
+          "text": "NSG filters traffic based on:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Resource group"
+            },
+            {
+              "letter": "B",
+              "text": "Security rules (ports/IPs)"
+            },
+            {
+              "letter": "C",
+              "text": "Identity logs"
+            },
+            {
+              "letter": "D",
+              "text": "Storage tier"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 46,
+          "text": "Conditional Access is used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Backup"
+            },
+            {
+              "letter": "B",
+              "text": "Enforcing access rules"
+            },
+            {
+              "letter": "C",
+              "text": "Encrypting databases"
+            },
+            {
+              "letter": "D",
+              "text": "Pricing"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 47,
+          "text": "Zero Trust assumes:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Everything is safe"
+            },
+            {
+              "letter": "B",
+              "text": "Trust but verify"
+            },
+            {
+              "letter": "C",
+              "text": "Never trust, always verify"
+            },
+            {
+              "letter": "D",
+              "text": "Trust internal users only"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 48,
+          "text": "Azure Defender provides:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Monitoring"
+            },
+            {
+              "letter": "B",
+              "text": "Security recommendations"
+            },
+            {
+              "letter": "C",
+              "text": "Billing alerts"
+            },
+            {
+              "letter": "D",
+              "text": "VM deployments"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 49,
+          "text": "Which service manages encryption keys?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure VM"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Key Vault"
+            },
+            {
+              "letter": "C",
+              "text": "Azure Monitor"
+            },
+            {
+              "letter": "D",
+              "text": "Cosmos DB"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 50,
+          "text": "Azure Policy helps:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Enforce rules and compliance"
+            },
+            {
+              "letter": "B",
+              "text": "Monitor logs"
+            },
+            {
+              "letter": "C",
+              "text": "Host web apps"
+            },
+            {
+              "letter": "D",
+              "text": "Encrypt VMs"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 51,
+          "text": "Azure DDoS Protection defends against:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Data loss"
+            },
+            {
+              "letter": "B",
+              "text": "Malware"
+            },
+            {
+              "letter": "C",
+              "text": "High-volume traffic attacks"
+            },
+            {
+              "letter": "D",
+              "text": "Unauthorized logins only"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 52,
+          "text": "Which provides identity governance?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure AD"
+            },
+            {
+              "letter": "B",
+              "text": "Blob Storage"
+            },
+            {
+              "letter": "C",
+              "text": "Log Analytics"
+            },
+            {
+              "letter": "D",
+              "text": "AKS"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 53,
+          "text": "Privileged Identity Management (PIM) provides:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Just-in-time admin access"
+            },
+            {
+              "letter": "B",
+              "text": "VM scaling"
+            },
+            {
+              "letter": "C",
+              "text": "Routing"
+            },
+            {
+              "letter": "D",
+              "text": "Backup"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 54,
+          "text": "Data in transit is secured using:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "TLS/SSL"
+            },
+            {
+              "letter": "B",
+              "text": "RAID"
+            },
+            {
+              "letter": "C",
+              "text": "HTTP"
+            },
+            {
+              "letter": "D",
+              "text": "FTP"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 55,
+          "text": "Data at rest encryption means:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Encrypting RAM"
+            },
+            {
+              "letter": "B",
+              "text": "Encrypting stored data"
+            },
+            {
+              "letter": "C",
+              "text": "Encrypting CPU"
+            },
+            {
+              "letter": "D",
+              "text": "Encrypting network packets only"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 56,
+          "text": "Azure Blueprints are used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Automation"
+            },
+            {
+              "letter": "B",
+              "text": "Pre-configured governance templates"
+            },
+            {
+              "letter": "C",
+              "text": "App hosting"
+            },
+            {
+              "letter": "D",
+              "text": "VM creation"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 57,
+          "text": "Which service allows monitoring identity risks?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure AD Identity Protection"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Metrics"
+            },
+            {
+              "letter": "C",
+              "text": "NSG"
+            },
+            {
+              "letter": "D",
+              "text": "VM Manager"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 58,
+          "text": "Compliance Manager helps:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Build VMs"
+            },
+            {
+              "letter": "B",
+              "text": "Assess compliance posture"
+            },
+            {
+              "letter": "C",
+              "text": "Run scripts"
+            },
+            {
+              "letter": "D",
+              "text": "Encrypt data"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 59,
+          "text": "Azure AD B2C is used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Internal employees"
+            },
+            {
+              "letter": "B",
+              "text": "Customer identity management"
+            },
+            {
+              "letter": "C",
+              "text": "Backup settings"
+            },
+            {
+              "letter": "D",
+              "text": "Firewall creation"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 60,
+          "text": "Which feature prevents accidental deletion?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "RBAC"
+            },
+            {
+              "letter": "B",
+              "text": "Locks"
+            },
+            {
+              "letter": "C",
+              "text": "MFA"
+            },
+            {
+              "letter": "D",
+              "text": "Policy"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Azure Pricing, SLA & Lifecycle",
+      "questions": [
+        {
+          "number": 61,
+          "text": "Pricing in Azure mainly depends on:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Weather"
+            },
+            {
+              "letter": "B",
+              "text": "Compute, storage & network usage"
+            },
+            {
+              "letter": "C",
+              "text": "VM color"
+            },
+            {
+              "letter": "D",
+              "text": "User type"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 62,
+          "text": "Azure Free Tier is valid for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "1 month"
+            },
+            {
+              "letter": "B",
+              "text": "12 months + some always-free"
+            },
+            {
+              "letter": "C",
+              "text": "7 days"
+            },
+            {
+              "letter": "D",
+              "text": "24 months"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 63,
+          "text": "Which gives highest savings?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Pay-as-you-go"
+            },
+            {
+              "letter": "B",
+              "text": "Spot instances"
+            },
+            {
+              "letter": "C",
+              "text": "Free trial"
+            },
+            {
+              "letter": "D",
+              "text": "Standard tier"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 64,
+          "text": "What does SLA define?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Security level"
+            },
+            {
+              "letter": "B",
+              "text": "Uptime guarantee"
+            },
+            {
+              "letter": "C",
+              "text": "Price range"
+            },
+            {
+              "letter": "D",
+              "text": "Backup schedule"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 65,
+          "text": "Which has the highest SLA?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Single VM"
+            },
+            {
+              "letter": "B",
+              "text": "VM with Availability Set"
+            },
+            {
+              "letter": "C",
+              "text": "VM with Availability Zones"
+            },
+            {
+              "letter": "D",
+              "text": "On-premises VM"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 66,
+          "text": "TCO Calculator helps compare:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Cloud vs on-prem cost"
+            },
+            {
+              "letter": "B",
+              "text": "VM speed"
+            },
+            {
+              "letter": "C",
+              "text": "Storage types"
+            },
+            {
+              "letter": "D",
+              "text": "Network rules"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 67,
+          "text": "Pricing Calculator helps:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Predict total monthly cost"
+            },
+            {
+              "letter": "B",
+              "text": "Fix errors"
+            },
+            {
+              "letter": "C",
+              "text": "Increase bandwidth"
+            },
+            {
+              "letter": "D",
+              "text": "Deploy networks"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 68,
+          "text": "Which factor affects VM cost?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "RAM/CPU size"
+            },
+            {
+              "letter": "B",
+              "text": "Desktop wallpaper"
+            },
+            {
+              "letter": "C",
+              "text": "Mouse type"
+            },
+            {
+              "letter": "D",
+              "text": "Screen size"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 69,
+          "text": "Lifecycle of Azure services includes:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Coding → Debugging → Deleting"
+            },
+            {
+              "letter": "B",
+              "text": "Preview → GA → Update → Retire"
+            },
+            {
+              "letter": "C",
+              "text": "Alpha → Beta → Cancel"
+            },
+            {
+              "letter": "D",
+              "text": "Draft → Release"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 70,
+          "text": "What is CapEx?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Operational expense"
+            },
+            {
+              "letter": "B",
+              "text": "Upfront spending on hardware"
+            },
+            {
+              "letter": "C",
+              "text": "VM billing"
+            },
+            {
+              "letter": "D",
+              "text": "Cloud bill"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 71,
+          "text": "What is OpEx?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Paying for cloud services monthly"
+            },
+            {
+              "letter": "B",
+              "text": "Buying hardware upfront"
+            },
+            {
+              "letter": "C",
+              "text": "Office bills"
+            },
+            {
+              "letter": "D",
+              "text": "Resource group"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 72,
+          "text": "Which reduces cost for long-term workloads?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Spot VMs"
+            },
+            {
+              "letter": "B",
+              "text": "Reserved Instances"
+            },
+            {
+              "letter": "C",
+              "text": "Free trial"
+            },
+            {
+              "letter": "D",
+              "text": "MFA"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 73,
+          "text": "What happens to spot VMs?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "They run forever"
+            },
+            {
+              "letter": "B",
+              "text": "They can be evicted anytime"
+            },
+            {
+              "letter": "C",
+              "text": "They are always cheaper"
+            },
+            {
+              "letter": "D",
+              "text": "They cannot be used"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 74,
+          "text": "Azure Billing Alert allows:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Auto deletion"
+            },
+            {
+              "letter": "B",
+              "text": "Send warning when cost increases"
+            },
+            {
+              "letter": "C",
+              "text": "Encrypt VM"
+            },
+            {
+              "letter": "D",
+              "text": "Add users"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 75,
+          "text": "Which is NOT a pricing factor?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Region"
+            },
+            {
+              "letter": "B",
+              "text": "Resource size"
+            },
+            {
+              "letter": "C",
+              "text": "Duration"
+            },
+            {
+              "letter": "D",
+              "text": "Theme color"
+            }
+          ],
+          "correct_answer": "D",
+          "explanation": ""
+        },
+        {
+          "number": 76,
+          "text": "Which plan is best for critical apps?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "SLA 99%"
+            },
+            {
+              "letter": "B",
+              "text": "SLA 99.9%"
+            },
+            {
+              "letter": "C",
+              "text": "SLA 99.99%"
+            },
+            {
+              "letter": "D",
+              "text": "SLA 90%"
+            }
+          ],
+          "correct_answer": "C",
+          "explanation": ""
+        },
+        {
+          "number": 77,
+          "text": "Azure cost management helps with:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Traffic routing"
+            },
+            {
+              "letter": "B",
+              "text": "Analyzing spending"
+            },
+            {
+              "letter": "C",
+              "text": "App creation"
+            },
+            {
+              "letter": "D",
+              "text": "Security logs"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 78,
+          "text": "What is GA?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "General Availability"
+            },
+            {
+              "letter": "B",
+              "text": "Global Account"
+            },
+            {
+              "letter": "C",
+              "text": "Government Authorization"
+            },
+            {
+              "letter": "D",
+              "text": "General Access"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 79,
+          "text": "Azure service retirement means:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Deleted from UI"
+            },
+            {
+              "letter": "B",
+              "text": "No longer supported"
+            },
+            {
+              "letter": "C",
+              "text": "Cheaper pricing"
+            },
+            {
+              "letter": "D",
+              "text": "Required for VMs"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 80,
+          "text": "Which shows estimated monthly cost?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Policy"
+            },
+            {
+              "letter": "B",
+              "text": "Pricing Calculator"
+            },
+            {
+              "letter": "C",
+              "text": "AD Connect"
+            },
+            {
+              "letter": "D",
+              "text": "NSG"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Azure Management & Monitoring",
+      "questions": [
+        {
+          "number": 81,
+          "text": "Azure Portal is used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Writing code"
+            },
+            {
+              "letter": "B",
+              "text": "Managing all Azure resources visually"
+            },
+            {
+              "letter": "C",
+              "text": "Creating emails"
+            },
+            {
+              "letter": "D",
+              "text": "Storing files"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 82,
+          "text": "Azure CLI is used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Deploying VMs using commands"
+            },
+            {
+              "letter": "B",
+              "text": "Image editing"
+            },
+            {
+              "letter": "C",
+              "text": "Billing"
+            },
+            {
+              "letter": "D",
+              "text": "File management"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 83,
+          "text": "Azure PowerShell is preferred for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Linux only"
+            },
+            {
+              "letter": "B",
+              "text": "Automation scripts"
+            },
+            {
+              "letter": "C",
+              "text": "SQL queries"
+            },
+            {
+              "letter": "D",
+              "text": "Gaming"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 84,
+          "text": "ARM stands for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Resource Manager"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Resource Machine"
+            },
+            {
+              "letter": "C",
+              "text": "Automatic Resource Model"
+            },
+            {
+              "letter": "D",
+              "text": "Access Rights Management"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 85,
+          "text": "ARM templates are:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "YAML-based scripts for automation"
+            },
+            {
+              "letter": "B",
+              "text": "Logs"
+            },
+            {
+              "letter": "C",
+              "text": "Firewalls"
+            },
+            {
+              "letter": "D",
+              "text": "Web apps"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 86,
+          "text": "Azure Monitor tracks:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "App performance and metrics"
+            },
+            {
+              "letter": "B",
+              "text": "Email inbox"
+            },
+            {
+              "letter": "C",
+              "text": "Passwords"
+            },
+            {
+              "letter": "D",
+              "text": "Keys"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 87,
+          "text": "Log Analytics is used for:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "File storage"
+            },
+            {
+              "letter": "B",
+              "text": "Querying logs"
+            },
+            {
+              "letter": "C",
+              "text": "Running Kubernetes"
+            },
+            {
+              "letter": "D",
+              "text": "VM networking"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 88,
+          "text": "Advisor provides:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Security scans only"
+            },
+            {
+              "letter": "B",
+              "text": "Cost, security, and performance recommendations"
+            },
+            {
+              "letter": "C",
+              "text": "Database backup"
+            },
+            {
+              "letter": "D",
+              "text": "Serverless apps"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 89,
+          "text": "Which tool collects logs from resources?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Blueprints"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Monitor"
+            },
+            {
+              "letter": "C",
+              "text": "Azure AD"
+            },
+            {
+              "letter": "D",
+              "text": "Key Vault"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 90,
+          "text": "Azure Automation allows:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Running scripts for operations"
+            },
+            {
+              "letter": "B",
+              "text": "Hosting VMs"
+            },
+            {
+              "letter": "C",
+              "text": "Storing NoSQL data"
+            },
+            {
+              "letter": "D",
+              "text": "Scaling networks"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 91,
+          "text": "Which helps track resource health?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Resource Health"
+            },
+            {
+              "letter": "B",
+              "text": "Key Vault"
+            },
+            {
+              "letter": "C",
+              "text": "NSG"
+            },
+            {
+              "letter": "D",
+              "text": "DDoS"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 92,
+          "text": "Service Health notifies:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "VM reboot schedule"
+            },
+            {
+              "letter": "B",
+              "text": "Azure outages & maintenance"
+            },
+            {
+              "letter": "C",
+              "text": "Billing alerts"
+            },
+            {
+              "letter": "D",
+              "text": "User roles"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 93,
+          "text": "Which is used for version control?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Azure Repos"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Blob"
+            },
+            {
+              "letter": "C",
+              "text": "App Service"
+            },
+            {
+              "letter": "D",
+              "text": "AKS"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 94,
+          "text": "DevOps pipelines help:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Continuous integration and deployment"
+            },
+            {
+              "letter": "B",
+              "text": "Encrypt storage"
+            },
+            {
+              "letter": "C",
+              "text": "Scale VMs"
+            },
+            {
+              "letter": "D",
+              "text": "Create networks"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 95,
+          "text": "Azure Backup provides:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "VM snapshots"
+            },
+            {
+              "letter": "B",
+              "text": "Firewalls"
+            },
+            {
+              "letter": "C",
+              "text": "VPN connections"
+            },
+            {
+              "letter": "D",
+              "text": "Logs"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 96,
+          "text": "Azure Site Recovery helps with:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Disaster recovery"
+            },
+            {
+              "letter": "B",
+              "text": "Cost alerts"
+            },
+            {
+              "letter": "C",
+              "text": "Role assignment"
+            },
+            {
+              "letter": "D",
+              "text": "VM scaling"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 97,
+          "text": "Which tool visualizes metrics?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Metrics Explorer"
+            },
+            {
+              "letter": "B",
+              "text": "NSG"
+            },
+            {
+              "letter": "C",
+              "text": "ACR"
+            },
+            {
+              "letter": "D",
+              "text": "Azure DNA"
+            }
+          ],
+          "correct_answer": "A",
+          "explanation": ""
+        },
+        {
+          "number": 98,
+          "text": "Which can be used to tag resources?",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Key Vault"
+            },
+            {
+              "letter": "B",
+              "text": "Azure Portal"
+            },
+            {
+              "letter": "C",
+              "text": "SQL DB"
+            },
+            {
+              "letter": "D",
+              "text": "Queue Storage"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 99,
+          "text": "Resource Locks prevent:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Traffic"
+            },
+            {
+              "letter": "B",
+              "text": "Accidental deletion"
+            },
+            {
+              "letter": "C",
+              "text": "CPU overuse"
+            },
+            {
+              "letter": "D",
+              "text": "Authentication"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        },
+        {
+          "number": 100,
+          "text": "Activity Log records:",
+          "options": [
+            {
+              "letter": "A",
+              "text": "Billing"
+            },
+            {
+              "letter": "B",
+              "text": "All control-plane operations on resources"
+            },
+            {
+              "letter": "C",
+              "text": "App performance"
+            },
+            {
+              "letter": "D",
+              "text": "Storage usage"
+            }
+          ],
+          "correct_answer": "B",
+          "explanation": ""
+        }
+      ]
+    }
+  ],
+  "answer_key": {
+    "1": "B",
+    "2": "C",
+    "3": "B",
+    "4": "C",
+    "5": "B",
+    "6": "C",
+    "7": "B",
+    "8": "B",
+    "9": "C",
+    "10": "C",
+    "11": "A",
+    "12": "B",
+    "13": "A",
+    "14": "C",
+    "15": "A",
+    "16": "B",
+    "17": "A",
+    "18": "A",
+    "19": "C",
+    "20": "C",
+    "21": "C",
+    "22": "B",
+    "23": "B",
+    "24": "B",
+    "25": "A",
+    "26": "B",
+    "27": "B",
+    "28": "B",
+    "29": "B",
+    "30": "B",
+    "31": "A",
+    "32": "A",
+    "33": "B",
+    "34": "B",
+    "35": "B",
+    "36": "B",
+    "37": "B",
+    "38": "B",
+    "39": "B",
+    "40": "A",
+    "41": "B",
+    "42": "A",
+    "43": "A",
+    "44": "B",
+    "45": "B",
+    "46": "B",
+    "47": "C",
+    "48": "B",
+    "49": "B",
+    "50": "A",
+    "51": "C",
+    "52": "A",
+    "53": "A",
+    "54": "A",
+    "55": "B",
+    "56": "B",
+    "57": "A",
+    "58": "B",
+    "59": "B",
+    "60": "B",
+    "61": "B",
+    "62": "B",
+    "63": "B",
+    "64": "B",
+    "65": "C",
+    "66": "A",
+    "67": "A",
+    "68": "A",
+    "69": "B",
+    "70": "B",
+    "71": "A",
+    "72": "B",
+    "73": "B",
+    "74": "B",
+    "75": "D",
+    "76": "C",
+    "77": "B",
+    "78": "A",
+    "79": "B",
+    "80": "B",
+    "81": "B",
+    "82": "A",
+    "83": "B",
+    "84": "A",
+    "85": "A",
+    "86": "A",
+    "87": "B",
+    "88": "B",
+    "89": "B",
+    "90": "A",
+    "91": "A",
+    "92": "B",
+    "93": "A",
+    "94": "A",
+    "95": "A",
+    "96": "A",
+    "97": "A",
+    "98": "B",
+    "99": "B",
+    "100": "B"
+  }
+}

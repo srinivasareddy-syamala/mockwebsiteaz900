@@ -1,0 +1,83 @@
+## 🚀 START HERE - How to Run Your AZ-900 Mock Test
+
+Your enterprise-level AZ-900 mock test website is ready to use!
+
+### Quick Start (2 Options)
+
+#### Option 1: Windows Users (EASIEST)
+1. Open File Explorer
+2. Navigate to: `c:\Users\srini\Desktop\AZ 900 -Streamlit and sql connection applications\mocksite`
+3. Double-click **`run.bat`**
+4. Wait 30-60 seconds, your browser will open automatically
+5. Click **"🚀 Start Quiz"** to begin!
+
+#### Option 2: All Users (Command Line)
+```powershell
+cd "c:\Users\srini\Desktop\AZ 900 -Streamlit and sql connection applications\mocksite"
+streamlit run app.py
+```
+
+### What You'll See
+
+✅ **Home Page** - Welcome screen with exam details
+✅ **Quiz Interface** - One question at a time with instant feedback
+✅ **100-Minute Timer** - Countdown with real-time display
+✅ **Results Dashboard** - Final score, analytics, and topic breakdown
+
+### Features at a Glance
+
+| Feature | Details |
+|---------|---------|
+| **Questions** | 100 multiple-choice |
+| **Topics** | 5 (20 questions each) |
+| **Timer** | 100 minutes |
+| **Feedback** | Instant with explanations |
+| **Progress** | Real-time progress bar |
+| **Results** | Comprehensive analytics |
+
+### Key Buttons to Know
+
+- **🚀 Start Quiz** - Begin the exam
+- **⬅️ Previous / Next ➡️** - Navigate between questions
+- **Topic Buttons** - Jump directly to any topic
+- **📊 Submit Exam** - End quiz and see results
+- **🔄 Retake Quiz** - Start over
+
+### Tips
+
+✓ Read questions carefully
+✓ Answer all 100 questions
+✓ Check explanations for wrong answers
+✓ Review the results dashboard
+✓ Retake to improve your score
+
+### Troubleshooting
+
+**Problem: Nothing happens when clicking run.bat**
+- Make sure Python is installed on your computer
+- Try the Command Line option instead
+
+**Problem: "Port 8501 already in use"**
+- Close other Streamlit apps
+- Or run: `streamlit run app.py --server.port=8502`
+
+**Problem: Slow performance**
+- Close extra browser tabs
+- Restart the app
+
+### Documentation
+
+- **README.md** - Full user guide
+- **QUICKSTART.md** - Quick setup guide
+- **PROJECT_SUMMARY.md** - Complete project overview
+
+### Need Help?
+
+All documentation is in the same folder as this file!
+
+---
+
+**Good luck with your AZ-900 exam! 🚀☁️**
+
+*Project created: December 2024*
+*Status: Ready to use*
